@@ -1,0 +1,66 @@
+# Pre-specified constants of the CRCG-Net experiment.
+# These values were fixed (on the synthetic benchmark, or by design) BEFORE any real-data
+# result was seen, and were not changed afterwards.
+# The authoritative copy lives in code cell 4 of CRCG_Net_v3.ipynb; this file documents it.
+# Changing a value here does NOT change the run: edit the notebook cell instead.
+
+walk_forward:
+  first_test_year: {D1: 2010, D2: 2016}
+  test_block_years: 2
+  validation_years: 2
+  embargo_weeks: 4
+  min_history_weeks: 156        # an instrument enters only after 3 years of data
+
+regimes:
+  hmm_states_K: 3               # also tested: 2 and 4 (ablation)
+  emission_features: [cross_sectional_volatility, return_dispersion_IQR, equal_weight_return, avg_pairwise_corr_13w]
+  joint_hmm_entropy_penalty: 0.1
+
+causal_graph:                   # regime-weighted SVAR with DAGMA acyclicity
+  l1_penalty_lambda1: 0.05      # chosen on synthetic data
+  edge_threshold_abs_A: 0.10    # chosen on synthetic data (standardised scale)
+  dagma_mu_path: [1.0, 0.1, 0.01, 0.001]
+  dagma_s_path: [1.0, 0.9, 0.8, 0.7]
+  stability_bootstraps: 20
+  bootstrap_block_weeks: 26
+  stability_frequency: 0.6
+
+correlation_and_ci_graphs:
+  correlation_threshold: 0.3    # |corr| of 52-week momentum
+  fdr_q: 0.05                   # Benjamini-Hochberg
+
+network_and_training:
+  hidden_units: 32
+  learning_rate: 0.001
+  chunk_length_weeks: 104
+  chunks_per_step: 8
+  turnover_penalty: 0.02
+  signal_clip: 3.0
+  ewma_vol_span_weeks: 26
+
+portfolio:
+  per_asset_vol_target: 0.15
+  gross_leverage_cap: 3.0
+  portfolio_vol_target: 0.10    # applied ex ante to EVERY strategy, including baselines
+  vol_target_lookback_weeks: 104
+  vol_target_max_leverage: 5.0
+  cost_bps_per_side: {Equity: 2.0, Bond: 1.0, FX: 2.0, Commodity: 4.0}
+
+seeds:
+  paper_profile: {R1-G1: 10, R1-G2: 10, R1-G4: 10, all_other_configs: 5}
+  confirm_profile: 5
+
+statistics:
+  bootstrap_resamples: 5000
+  bootstrap_mean_block_weeks: 26
+  sharpe_difference_test: Ledoit-Wolf HAC
+  multiple_testing: Holm, separately within confirmatory and exploratory families
+  newey_west_lags: 4
+
+synthetic_benchmark:
+  assets: 48
+  weeks: 1300
+  regimes: 3
+  confounder_strengths_rho: [0.0, 0.3, 0.6]
+  replications_per_rho: 20
+  train_share: 0.7

@@ -1,0 +1,33 @@
+code,ticker_or_series,asset_class,source,return_construction,description
+SPY,SPY,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,US large cap
+QQQ,QQQ,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Nasdaq-100
+IWM,IWM,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,US small cap
+EFA,EFA,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,EAFE
+EEM,EEM,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Emerging markets
+EWJ,EWJ,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Japan
+EWG,EWG,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Germany
+EWU,EWU,Equity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,United Kingdom
+SHY,SHY,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,UST 1-3Y
+IEF,IEF,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,UST 7-10Y
+TLT,TLT,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,UST 20Y+
+TIP,TIP,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,TIPS
+LQD,LQD,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,IG corporate
+HYG,HYG,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,High yield
+BWX,BWX,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Intl Treasury
+EMB,EMB,Bond,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,EM USD sovereign
+FXE,FXE,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Euro
+FXY,FXY,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Yen
+FXB,FXB,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Pound
+FXA,FXA,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Australian dollar
+FXC,FXC,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Canadian dollar
+FXF,FXF,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Swiss franc
+UUP,UUP,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,US dollar index
+CEW,CEW,FX,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,EM currencies
+GLD,GLD,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Gold
+SLV,SLV,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Silver
+USO,USO,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,WTI crude
+UNG,UNG,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Natural gas
+DBA,DBA,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Agriculture
+DBB,DBB,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Base metals
+DBE,DBE,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Energy
+DBP,DBP,Commodity,Yahoo Finance (ETF),dividend-adjusted return minus 3-month T-bill,Precious metals

@@ -1,0 +1,4 @@
+variable,fred_series,source,use_in_pipeline
+VIX,VIXCLS,FRED (CBOE Volatility Index),weekly change in log VIX; control variable c_t
+Credit spread,BAA10Y,FRED (Moody's Baa corporate yield minus 10-year Treasury),weekly change; control variable c_t
+Risk-free rate,DTB3,FRED (3-month Treasury bill),converts index and futures returns to excess returns

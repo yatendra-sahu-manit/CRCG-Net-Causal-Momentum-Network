@@ -1,0 +1,49 @@
+code,ticker_or_series,asset_class,source,return_construction,description
+ES,ES=F,Equity,Yahoo Finance (front-month future),futures price return,S&P 500 e-mini future
+NQ,NQ=F,Equity,Yahoo Finance (front-month future),futures price return,Nasdaq-100 e-mini future
+YM,YM=F,Equity,Yahoo Finance (front-month future),futures price return,Dow e-mini future
+RUT,^RUT,Equity,Yahoo Finance,index price return minus 3-month T-bill,Russell 2000
+DAX,^GDAXI,Equity,Yahoo Finance,index price return minus 3-month T-bill,DAX
+CAC,^FCHI,Equity,Yahoo Finance,index price return minus 3-month T-bill,CAC 40
+FTSE,^FTSE,Equity,Yahoo Finance,index price return minus 3-month T-bill,FTSE 100
+SX5E,^STOXX50E,Equity,Yahoo Finance,index price return minus 3-month T-bill,Euro Stoxx 50
+NKY,^N225,Equity,Yahoo Finance,index price return minus 3-month T-bill,Nikkei 225
+HSI,^HSI,Equity,Yahoo Finance,index price return minus 3-month T-bill,Hang Seng
+AS51,^AXJO,Equity,Yahoo Finance,index price return minus 3-month T-bill,S&P/ASX 200
+KOSPI,^KS11,Equity,Yahoo Finance,index price return minus 3-month T-bill,KOSPI
+UST1,DGS1,Bond,FRED H.15,duration-convexity return from the 1-year constant-maturity yield,US Treasury 1Y
+UST2,DGS2,Bond,FRED H.15,duration-convexity return from the 2-year constant-maturity yield,US Treasury 2Y
+UST3,DGS3,Bond,FRED H.15,duration-convexity return from the 3-year constant-maturity yield,US Treasury 3Y
+UST5,DGS5,Bond,FRED H.15,duration-convexity return from the 5-year constant-maturity yield,US Treasury 5Y
+UST7,DGS7,Bond,FRED H.15,duration-convexity return from the 7-year constant-maturity yield,US Treasury 7Y
+UST10,DGS10,Bond,FRED H.15,duration-convexity return from the 10-year constant-maturity yield,US Treasury 10Y
+UST20,DGS20,Bond,FRED H.15,duration-convexity return from the 20-year constant-maturity yield,US Treasury 20Y
+UST30,DGS30,Bond,FRED H.15,duration-convexity return from the 30-year constant-maturity yield,US Treasury 30Y
+EUR,DEXUSEU,FX,FRED H.10,spot return,EUR/USD
+JPY,DEXJPUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),JPY vs USD
+GBP,DEXUSUK,FX,FRED H.10,spot return,GBP/USD
+CAD,DEXCAUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),CAD vs USD
+CHF,DEXSZUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),CHF vs USD
+AUD,DEXUSAL,FX,FRED H.10,spot return,AUD/USD
+NZD,DEXUSNZ,FX,FRED H.10,spot return,NZD/USD
+SEK,DEXSDUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),SEK vs USD
+NOK,DEXNOUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),NOK vs USD
+MXN,DEXMXUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),MXN vs USD
+KRW,DEXKOUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),KRW vs USD
+INR,DEXINUS,FX,FRED H.10,spot return (series inverted; quoted as foreign per USD),INR vs USD
+CL,CL=F,Commodity,Yahoo Finance (front-month future),futures price return,WTI crude oil
+NG,NG=F,Commodity,Yahoo Finance (front-month future),futures price return,Natural gas
+HO,HO=F,Commodity,Yahoo Finance (front-month future),futures price return,Heating oil (ULSD)
+RB,RB=F,Commodity,Yahoo Finance (front-month future),futures price return,RBOB gasoline
+GC,GC=F,Commodity,Yahoo Finance (front-month future),futures price return,Gold
+SI,SI=F,Commodity,Yahoo Finance (front-month future),futures price return,Silver
+HG,HG=F,Commodity,Yahoo Finance (front-month future),futures price return,Copper
+PL,PL=F,Commodity,Yahoo Finance (front-month future),futures price return,Platinum
+PA,PA=F,Commodity,Yahoo Finance (front-month future),futures price return,Palladium
+ZC,ZC=F,Commodity,Yahoo Finance (front-month future),futures price return,Corn
+ZW,ZW=F,Commodity,Yahoo Finance (front-month future),futures price return,Wheat
+ZS,ZS=F,Commodity,Yahoo Finance (front-month future),futures price return,Soybeans
+KC,KC=F,Commodity,Yahoo Finance (front-month future),futures price return,Coffee
+SB,SB=F,Commodity,Yahoo Finance (front-month future),futures price return,Sugar
+CC,CC=F,Commodity,Yahoo Finance (front-month future),futures price return,Cocoa
+CT,CT=F,Commodity,Yahoo Finance (front-month future),futures price return,Cotton

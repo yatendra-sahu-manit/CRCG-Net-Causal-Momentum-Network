@@ -1,0 +1,21 @@
+{
+  "profile": "paper",
+  "data_source": "real",
+  "universe": "D1",
+  "n_assets": 48,
+  "n_weeks": 1435,
+  "first_week": "1999-06-11",
+  "last_week": "2026-12-04",
+  "sha256": "00f3dcd5177551e7b4b9989525d4d9a6a736b509e517545935f76b0cf861c2d0",
+  "created": "2026-12-06 11:45",
+  "class_counts": {
+    "Commodity": 16,
+    "Equity": 12,
+    "FX": 12,
+    "Bond": 8
+  },
+  "python": "3.11.0",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1"
+}

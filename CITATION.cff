@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you refer to this code or these results, please cite this software as below. All rights reserved; see LICENSE."
+title: "CRCG-Net: code and results for 'Do Regime-Conditioned Causal Graphs Improve Cross-Asset Momentum Trading?'"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+repository-code: "https://github.com/YOUR-GITHUB-USERNAME/crcg-net-causal-momentum"
+authors:
+  - given-names: Yatendra
+    family-names: Sahu
+    affiliation: "Indian Institute of Information Technology Bhopal, India"
+    email: yatendra.manit@gmail.com
+  - given-names: Punya
+    family-names: Modi
+    affiliation: "Indian Institute of Information Technology Bhopal, India"
+    email: modipunya@gmail.com
+keywords:
+  - causal discovery
+  - graph neural networks
+  - time-series momentum
+  - regime switching
+  - transaction costs
+  - backtest overfitting
