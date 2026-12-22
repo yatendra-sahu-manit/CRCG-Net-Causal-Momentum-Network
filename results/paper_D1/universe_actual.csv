@@ -1,0 +1,49 @@
+code,source,cls,kind,name,roll_days_flagged,first_available_week,weeks_with_returns,ann_vol_pct
+ES,ES=F,Equity,fut,S&P 500 e-mini future,0,2003-09-12,1368,17.7
+NQ,NQ=F,Equity,fut,Nasdaq-100 e-mini future,0,2003-09-12,1368,23.1
+YM,YM=F,Equity,fut,Dow e-mini future,0,2005-04-01,1287,16.7
+RUT,^RUT,Equity,idx,Russell 2000,0,2002-05-31,1435,22.9
+DAX,^GDAXI,Equity,idx,DAX,0,2002-05-31,1435,22.1
+CAC,^FCHI,Equity,idx,CAC 40,0,2002-05-31,1435,20.8
+FTSE,^FTSE,Equity,idx,FTSE 100,0,2002-05-31,1435,16.9
+SX5E,^STOXX50E,Equity,idx,Euro Stoxx 50,0,2010-03-26,1027,21.3
+NKY,^N225,Equity,idx,Nikkei 225,0,2002-05-31,1433,21.7
+HSI,^HSI,Equity,idx,Hang Seng,0,2002-05-31,1435,22.0
+AS51,^AXJO,Equity,idx,S&P/ASX 200,0,2002-05-31,1435,14.7
+KOSPI,^KS11,Equity,idx,KOSPI,0,2002-05-31,1433,24.1
+UST1,DGS1,Bond,yld,US Treasury 1Y,0,2002-05-31,1435,0.6
+UST2,DGS2,Bond,yld,US Treasury 2Y,0,2002-05-31,1435,1.6
+UST3,DGS3,Bond,yld,US Treasury 3Y,0,2002-05-31,1435,2.5
+UST5,DGS5,Bond,yld,US Treasury 5Y,0,2002-05-31,1435,4.2
+UST7,DGS7,Bond,yld,US Treasury 7Y,0,2002-05-31,1435,5.8
+UST10,DGS10,Bond,yld,US Treasury 10Y,0,2002-05-31,1435,7.4
+UST20,DGS20,Bond,yld,US Treasury 20Y,0,2002-05-31,1435,11.6
+UST30,DGS30,Bond,yld,US Treasury 30Y,0,2002-05-31,1435,14.5
+EUR,DEXUSEU,FX,fx,EUR/USD,0,2002-05-31,1434,9.0
+JPY,DEXJPUS,FX,fx,JPY vs USD,0,2002-05-31,1434,9.8
+GBP,DEXUSUK,FX,fx,GBP/USD,0,2002-05-31,1434,9.1
+CAD,DEXCAUS,FX,fx,CAD vs USD,0,2002-05-31,1434,8.1
+CHF,DEXSZUS,FX,fx,CHF vs USD,0,2002-05-31,1434,10.3
+AUD,DEXUSAL,FX,fx,AUD/USD,0,2002-05-31,1434,11.9
+NZD,DEXUSNZ,FX,fx,NZD/USD,0,2002-05-31,1434,12.3
+SEK,DEXSDUS,FX,fx,SEK vs USD,0,2002-05-31,1434,11.2
+NOK,DEXNOUS,FX,fx,NOK vs USD,0,2002-05-31,1434,12.0
+MXN,DEXMXUS,FX,fx,MXN vs USD,0,2002-05-31,1434,11.1
+KRW,DEXKOUS,FX,fx,KRW vs USD,0,2002-05-31,1434,9.3
+INR,DEXINUS,FX,fx,INR vs USD,0,2002-05-31,1434,6.0
+CL,CL=F,Commodity,fut,WTI crude oil,10,2003-08-15,1372,38.7
+NG,NG=F,Commodity,fut,Natural gas,3,2003-08-22,1371,56.6
+HO,HO=F,Commodity,fut,Heating oil (ULSD),5,2003-08-29,1370,36.9
+RB,RB=F,Commodity,fut,RBOB gasoline,8,2003-10-24,1362,40.8
+GC,GC=F,Commodity,fut,Gold,2,2003-08-22,1371,17.4
+SI,SI=F,Commodity,fut,Silver,5,2003-08-22,1371,31.9
+HG,HG=F,Commodity,fut,Copper,1,2003-08-22,1371,25.9
+PL,PL=F,Commodity,fut,Platinum,7,2002-07-19,1313,26.6
+PA,PA=F,Commodity,fut,Palladium,5,2002-05-31,1362,36.9
+ZC,ZC=F,Commodity,fut,Corn,3,2003-07-25,1375,28.1
+ZW,ZW=F,Commodity,fut,Wheat,1,2003-07-11,1377,31.2
+ZS,ZS=F,Commodity,fut,Soybeans,3,2003-09-12,1368,24.6
+KC,KC=F,Commodity,fut,Coffee,0,2002-12-27,1405,31.6
+SB,SB=F,Commodity,fut,Sugar,0,2003-02-21,1397,32.2
+CC,CC=F,Commodity,fut,Cocoa,3,2002-12-27,1405,34.7
+CT,CT=F,Commodity,fut,Cotton,1,2002-12-27,1405,29.4

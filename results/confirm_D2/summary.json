@@ -1,0 +1,123 @@
+{
+  "manifest": {
+    "profile": "confirm",
+    "data_source": "real",
+    "universe": "D2",
+    "n_assets": 32,
+    "n_weeks": 1270,
+    "first_week": "2002-08-09",
+    "last_week": "2026-12-04",
+    "sha256": "5a77f0f9ff9c412b47eda069b2b5bfc2412e40e82db7281a3fb8c021fbb543f7",
+    "created": "2026-12-07 21:25",
+    "class_counts": {
+      "Equity": 8,
+      "Bond": 8,
+      "FX": 8,
+      "Commodity": 8
+    },
+    "python": "3.11.0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "primary": {
+    "SR": 0.089166276150301,
+    "SR_lo": -0.4330094111949569,
+    "SR_hi": 0.6473178277173643,
+    "SR_raw": 0.3034176323256271,
+    "SR_seed_mean": 0.11013786396153571,
+    "SR_seed_sd": 0.22890382756896027,
+    "n_seeds": 5,
+    "AnnRet": 0.008687906766961332,
+    "Vol": 0.09743489513539604,
+    "Sortino": 0.12112939608860933,
+    "MDD": -0.271568729321781,
+    "Calmar": 0.031991558043735796,
+    "Hit": 0.5333333333333333,
+    "Turnover": 104.70256662155434,
+    "AvgLeverage": 2.5947769225221906,
+    "DSR": 0.28158569463032895
+  },
+  "hypotheses": [
+    {
+      "family": "confirmatory",
+      "hypothesis": "Joint HMM beats frozen HMM, graph G0",
+      "model_A": "R2-G0",
+      "model_B": "R1-G0",
+      "SR_A": 0.015244034341989855,
+      "SR_B": 0.11125347203187763,
+      "diff": -0.09600943769663302,
+      "p": 0.17156942487177873,
+      "p_holm": 0.6862776994871149,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    },
+    {
+      "family": "confirmatory",
+      "hypothesis": "Joint HMM beats frozen HMM, graph G1",
+      "model_A": "R2-G1",
+      "model_B": "R1-G1",
+      "SR_A": 0.39890868195509727,
+      "SR_B": 0.44724641138500326,
+      "diff": -0.048337729433739804,
+      "p": 0.5568853859128231,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    },
+    {
+      "family": "confirmatory",
+      "hypothesis": "Joint HMM beats frozen HMM, graph G4",
+      "model_A": "R2-G4",
+      "model_B": "R1-G4",
+      "SR_A": 0.07520082294898482,
+      "SR_B": 0.089166276150301,
+      "diff": -0.013965453202397816,
+      "p": 0.9393145929133735,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    },
+    {
+      "family": "confirmatory",
+      "hypothesis": "Joint HMM beats frozen HMM, graph G5",
+      "model_A": "R2-G5",
+      "model_B": "R1-G5",
+      "SR_A": 0.3187742707335175,
+      "SR_B": 0.2792055345385926,
+      "diff": 0.03956873619749474,
+      "p": 0.6172780838194523,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    },
+    {
+      "family": "exploratory",
+      "hypothesis": "SVAR-DAGMA graph vs plain GAT",
+      "model_A": "R1-G4",
+      "model_B": "R1-G1",
+      "SR_A": 0.089166276150301,
+      "SR_B": 0.44724641138500326,
+      "diff": -0.35808013526051524,
+      "p": 0.16034102856236687,
+      "p_holm": 0.32068205712473374,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    },
+    {
+      "family": "exploratory",
+      "hypothesis": "Learned graph vs plain GAT",
+      "model_A": "R1-G5",
+      "model_B": "R1-G1",
+      "SR_A": 0.2792055345385926,
+      "SR_B": 0.44724641138500326,
+      "diff": -0.16804087685980057,
+      "p": 0.5659766135905214,
+      "p_holm": 0.5659766135905214,
+      "significant_holm": false,
+      "A_beats_B_conclusive": false
+    }
+  ],
+  "breakeven_bps": 2.657408934544936,
+  "checks": []
+}
